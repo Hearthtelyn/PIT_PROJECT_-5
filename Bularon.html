@@ -1,22 +1,109 @@
 <!DOCTYPE html>
 <html> 
 <head>
-<h1>MY PERSONAL INFORMATION</h1>
+<h1>About My Self</h1>
 </head>
+<link rel="stylesheet" href="bularon.css">
 <body>
     
 
 <P> Name:Karen Joy P. Bularon</P>
 <p> Age: 18 year's old</p>
+<p>Student ID: 2026306847</p>
 <p> Address: Upper Langcangan Oroquieta City</p>
 <p> Course: BSIT-1B</p>
 
-<h2>DESCRIPTION:</h2>
 
 <p> Hello I am ate Kai, a simple and a funny girl ,i love eating,sleeping,and singing.<p>
-    <img src="https://lh3.googleusercontent.com/a/ACg8ocJnqJT-nGht2EzVjBSNSjqVzHepqA1ztyh4nS7QzYFGot-WM99I=s60-c"
-    width="100"
+   
+<img src="66213ce3-093f-43ae-baa7-a8a191765fcb.jpg"
+     width="500"
+     alt="Profile Picture">
+ 
+<div class="problem-section">
+    <h2>Assigned Situation Problem</h2>
+
+    <p>
+        A factory records the production quantities for 10 days.
+        Create a program that analyzes the quantities and counts
+        how many days produced 100 units or above.
+    </p>
+</div>
     
+
+<h2>C Source Code</h2>
+<pre><code>
+    
+    #include &lt;stdio.h&gt;
+    int main() {
+    int production[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    printf("FACTORY PRODUCTION ANALYSIS\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Enter production for Day %d: ", i + 1);
+        scanf("%d", &production[i]);
+
+        total = total + production[i];
+
+        if (i == 0) {
+            highest = production[i];
+            lowest = production[i];
+        } else {
+            if (production[i] > highest) {
+                highest = production[i];
+            }
+
+            if (production[i] < lowest) {
+                lowest = production[i];
+            }
+        }
+
+        if (production[i] >= 100) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n===== PRODUCTION RESULTS =====\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Day %d: %d units\n", i + 1, production[i]);
+    }
+
+    printf("\nTotal Production: %d units\n", total);
+    printf("Average Production: %.2f units\n", average);
+    printf("Highest Production: %d units\n", highest);
+    printf("Lowest Production: %d units\n", lowest);
+    printf("Days that produced 100 units or above: %d\n", count);
+
+    return 0;
+}
+
+</code></pre>
+<h2>Program Output</h2>
+
+    <img src="Screenshot 2026-12-16 085835.png" alt="actual book borrowed results" width="1000">
+ <hr>
+  <img src="Screenshot 2026-12-16 085848.png" alt="actual book borrowed results" width="500">
+        <a href="group members.html" class="back-button">
+            Back to Group 5
+        </a>
+    <h1> THANK YOU!</h1>
+     
+    
+</body>
+</html> 
+
+ 
+
 
 </body>
 </html>
