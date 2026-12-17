@@ -16,6 +16,92 @@
     <img src="https://scontent.fmnl9-4.fna.fbcdn.net/v/t39.30808-1/877167657_122286748010120828_3675918629993156216_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s200x200&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_ohc=gDn86iQmZNAQ7kNvwG0wnTX&_nc_oc=Adppv7pqHlcJLX2Y1I3PJRvzERRxg1QRGq4X2BsWxc0E3WuZ1HKDvFqH3EPV8eVxYZU&_nc_zt=24&_nc_ht=scontent.fmnl9-4.fna&_nc_gid=y3kHxcokYIfiRSl_zGMbtQ&_nc_ss=7b389&oh=00_AQX64fA45KjPVQRJIJCI6uLx1n3o6fo7tQ-D0yH2SwrwlQ&oe=6B1ECC73"
      width="100"
 
+<div class="problem-section">
+    <h2>Assigned Situation Problem</h2>
 
+    <p>
+        A coach records the running distances of 10 athletes. Create a program that analyzes the distances and counts how many athletes ran 5 kilometers or above.
+    </p>
+</div>
+
+<h2>C Source Code</h2>
+<pre><code>
+
+#include <stdio.h>
+
+int main() {
+    float distance[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+
+    // Input the distances of 10 athletes
+    printf("Enter the running distances of 10 athletes:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Athlete %d: ", i + 1);
+        scanf("%f", &distance[i]);
+
+        total = total + distance[i];
+
+        // Count athletes who ran 5 km or above
+        if (distance[i] >= 5) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    // Initialize highest and lowest values
+    highest = distance[0];
+    lowest = distance[0];
+
+    // Determine highest and lowest distances
+    for (int i = 1; i < 10; i++) {
+        if (distance[i] > highest) {
+            highest = distance[i];
+        } else {
+            highest = highest;
+        }
+
+        if (distance[i] < lowest) {
+            lowest = distance[i];
+        } else {
+            lowest = lowest;
+        }
+    }
+
+    // Compute average
+    average = total / 10;
+
+    // Display all results
+    printf("\n===== RUNNING DISTANCE RESULTS =====\n");
+
+    printf("\nAthletes' Distances:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Athlete %d: %.2f km\n", i + 1, distance[i]);
+    }
+
+    printf("\nTotal Distance: %.2f km\n", total);
+    printf("Average Distance: %.2f km\n", average);
+    printf("Highest Distance: %.2f km\n", highest);
+    printf("Lowest Distance: %.2f km\n", lowest);
+    printf("Athletes who ran 5 km or above: %d\n", count);
+
+    return 0;
+}
+
+</code></pre>
+<h2>Program Output</h2>
+
+    <img src="file:///C:/Users/johnl/Pictures/Screenshots/Screenshot%202026-12-17%20173222.png" alt="the result of program">
+    <hr>
+    <img src="file:///C:/Users/johnl/Desktop/Guia,%20J/Screenshot%202026-12-17%20173125.png" alt="the actual output of C program">
+    
+        </a>
+    <h1> THANK YOU!</h1>
+     
+    
 </body>
-    </html>
+</html> 
