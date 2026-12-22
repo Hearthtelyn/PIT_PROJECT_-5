@@ -1,52 +1,451 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Group Members</title>
-    <link rel="stylesheet" href="members.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group 5 | Combined PIT Project</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #999;
+}
+
+nav {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.page {
+    display: none;
+    padding: 65px 8%;
+    text-align: center;
+    min-height: 75vh;
+}
+
+.page.active {
+    display: block;
+}
+
+.tag {
+    color: #999;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    color: #888;
+}
+
+.description {
+    color: #aaa;
+    max-width: 550px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+button {
+    padding: 15px 35px;
+    background: #ededed;
+    color: #111;
+    border: 1px solid #ededed;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: transparent;
+    color: white;
+}
+
+.secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid #555;
+}
+
+.secondary:hover {
+    background: white;
+    color: black;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.members {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 750px;
+    margin: 35px auto;
+}
+
+.member-card {
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 10px;
+    padding: 25px 15px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.member-card:hover {
+    border-color: #aaa;
+    transform: translateY(-4px);
+}
+
+.number {
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.member-card h3 {
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.member-card p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 60px;
+}
+
+.member-card button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+}
+
+.info {
+    max-width: 750px;
+    margin: 65px auto 0;
+    border-top: 1px solid #292929;
+    padding-top: 25px;
+}
+
+.info h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.info p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.back {
+    margin-top: 25px;
+}
+
+footer {
+    border-top: 1px solid #292929;
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .members {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 20px 5%;
+    }
+
+    .page {
+        padding: 55px 6%;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <div class="container">
+<header>
+    <div class="logo">GROUP <span>05.</span></div>
+    <nav>USTP OROQUIETA CAMPUS</nav>
+</header>
 
-        <h1>WELCOME TO OUR GROUP!</h1>
+<!-- MAIN PAGE -->
+<section id="home" class="page active">
 
-        <p class="subtitle">
-            Four minds, one journey. Explore our profiles and get to know us!
+    <div class="tag">WELCOME TO OUR WEBSITE</div>
+
+    <h1>WELCOME, <span>VISITORS.</span></h1>
+
+    <p class="description">
+        Welcome to the official combined PIT Project website
+        of Group 5. This webpage brings together our IT111
+        group project and IT112 individual programming
+        and profile websites in one place.
+        Explore our projects, meet our members, and discover
+        the work we have created.
+    </p>
+
+    <div class="buttons">
+        <button onclick="showPage('it111')">
+            EXPLORE IT111 →
+        </button>
+
+        <button class="secondary"
+                onclick="showPage('it112')">
+            EXPLORE IT112 →
+        </button>
+    </div>
+
+    <div class="info">
+        <h2>ABOUT THIS WEBSITE</h2>
+        <p>
+            This website serves as our group's main portal
+            for our Information Technology 111 and 112
+            culminating projects. It provides easy navigation
+            to our group website and individual member
+            programming profiles.
         </p>
+    </div>
 
-        <h2>OUR GROUP MEMBERS</h2>
+</section>
 
-        <div class="members">
 
-            <a href="bularon.html" class="member-button">
-                Karen Joy Bularon
-            </a>
+<!-- IT111 PAGE -->
+<section id="it111" class="page">
 
-            <a href="ate.html" class="member-button">
-                Hearthtelyn Ate
-            </a>
+    <div class="tag">GROUP PROJECT</div>
 
-            <a href="fernadez.html" class="member-button">
-                Zoe Fernadez
-            </a>
+    <h1>IT<span>111.</span></h1>
 
-            <a href="guia.html" class="member-button">
-                Jirah Guia
-            </a>
+    <h2 class="section-title">Our Group Website</h2>
 
-        </div>
+    <p class="description">
+        Explore our IT111 culminating project.
+        This section contains the website developed
+        by Group 5 as part of our group activities
+        and project requirements.
+    </p>
 
-        <h3>THANK YOU FOR VISITING!</h3>
+    <div class="buttons">
 
-        <p class="footer">
-            GROUP MEMBERS | BSIT 1B
-        </p>
+        <!-- group5.html -->
+        <button onclick="window.open(
+        'group5.html’,
+        '_blank')">
+
+            VISIT IT111 WEBSITE ↗
+
+        </button>
 
     </div>
 
+    <button class="secondary back"
+            onclick="showPage('home')">
+        ← BACK TO MAIN PAGE
+    </button>
+
+</section>
+
+
+<!-- IT112 PAGE -->
+<section id="it112" class="page">
+
+    <div class="tag">INDIVIDUAL PROJECTS</div>
+
+    <h1>IT<span>112.</span></h1>
+
+    <h2 class="section-title">Meet Our Members</h2>
+
+    <p class="description">
+        Get to know the members of Group 5 and explore
+        their individual programming and profile websites.
+        Each member has an assigned programming problem
+        to solve using the C programming language.
+    </p>
+
+    <div class="members">
+
+        <!-- MEMBER 1 -->
+        <div class="member-card">
+            <div class="number">NO. 22</div>
+
+            <h3>Ate, H.</h3>
+
+            <p>
+                Computer Shop Usage Analysis.
+                Analyzes the computer usage hours
+                of 10 customers and counts those
+                who used the computer for 3 hours or above.
+            </p>
+
+            <button onclick="window.open(
+            'ate.html',
+            '_blank')">
+
+                VIEW PROFILE ↗
+
+            </button>
+        </div>
+
+
+        <!-- MEMBER 2 -->
+        <div class="member-card">
+            <div class="number">NO. 23</div>
+
+            <h3>Bularon, K.J.</h3>
+
+            <p>
+                Factory Production Analysis.
+                Analyzes production quantities
+                for 10 days and counts days
+                with 100 units or above.
+            </p>
+
+            <button onclick="window.open(
+            'Bularon.html',
+            '_blank')">
+
+                VIEW PROFILE ↗
+
+            </button>
+        </div>
+
+
+        <!-- MEMBER 3 -->
+        <div class="member-card">
+            <div class="number">NO. 24</div>
+
+            <h3>Fernandez, Z.</h3>
+
+            <p>
+                Online Seller Order Analysis.
+                Analyzes the order amounts of
+                10 customers and counts orders
+                worth ₱1,000 or above.
+            </p>
+
+            <button onclick="window.open(
+            'Fernandez.html',
+            '_blank')">
+
+                VIEW PROFILE ↗
+
+            </button>
+        </div>
+
+
+        <!-- MEMBER 4 -->
+        <div class="member-card">
+            <div class="number">NO. 25</div>
+
+            <h3>Guia, J.</h3>
+
+            <p>
+                Running Distance Analysis.
+                Analyzes the running distances
+                of 10 athletes and counts those
+                who ran 5 kilometers or above.
+            </p>
+
+            <button onclick="window.open(
+            'Guia.html/index.html',
+            '_blank')">
+
+                VIEW PROFILE ↗
+
+            </button>
+        </div>
+
+    </div>
+
+    <button class="secondary back"
+            onclick="showPage('home')">
+
+        ← BACK TO MAIN PAGE
+
+    </button>
+
+</section>
+
+
+<footer>
+    <p>GROUP 5 | COMBINED IT111 & IT112 PIT PROJECT</p>
+    <p style="margin-top:8px;">
+        © 2026 | USTP OROQUIETA CAMPUS
+    </p>
+</footer>
+
+
+<script>
+
+function showPage(pageId) {
+
+    let pages = document.querySelectorAll('.page');
+
+    pages.forEach(function(page) {
+        page.classList.remove('active');
+    });
+
+    document.getElementById(pageId)
+        .classList.add('active');
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+</script>
+
 </body>
 </html>
+
